@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { runCli } from '../scripts/wechat_draft_pipeline.mjs';
+import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { listThemes, runCli } from '../scripts/wechat_draft_pipeline.mjs';
 import { parseArgs } from '../scripts/wechat_article_sync.mjs';
 import { randomUUID } from 'node:crypto';
 
@@ -17,6 +20,26 @@ test('local modes never upload or require model or WeChat access', async t => {
   const result = await runCli([...sample, '--dry-run']);
   assert.ok(result.accounts[0].dry_run);
   assert.match(result.accounts[0].payload.articles[0].content, /河岸书店/);
+  assert.equal(fetch.mock.callCount(), 0);
+});
+
+test('each bundled theme renders the sample offline without including local paths', async t => {
+  const dir = await mkdtemp(join(tmpdir(), 'article-themes-'));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const fetch = t.mock.method(globalThis, 'fetch', () => { throw Error('unexpected network'); });
+  t.mock.method(console, 'log', () => {});
+  const themes = await listThemes();
+  const layouts = new Set();
+  for (const theme of themes) {
+    const file = join(dir, theme + '.html');
+    const result = await runCli([...sample, '--render-only', '--theme', theme, '--output-html', file]);
+    assert.equal(result.theme, theme);
+    const html = await readFile(file, 'utf8');
+    assert.match(html, /河岸书店/);
+    assert.ok(!html.includes(process.cwd()) && !html.includes(dir));
+    layouts.add(html);
+  }
+  assert.equal(layouts.size, themes.length);
   assert.equal(fetch.mock.callCount(), 0);
 });
 

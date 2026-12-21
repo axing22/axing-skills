@@ -43,7 +43,7 @@ footer{font-size:13px;color:#56685e;line-height:1.8;margin-top:31px}
 article{margin:33px 0;background:white;padding:38px 39px;box-shadow:0 10px 36px #213b3111;border-radius:5px}
 h2.headline{font-weight:650;font-size:25px;line-height:1.4;margin:0 0 12px;color:#141f19}
 .kicker{font-size:14px;color:#738078;margin-bottom:25px}
-@media(max-width:880px){main{display:block;width:min(94%,640px)}aside{position:static;padding:25px 6px 0}h1{font-size:29px;margin:16px 0}h1 br{display:none}.intro{display:none}small{font-size:12px;margin-bottom:8px}button{font-size:14px;padding:9px 8px}nav{gap:6px}footer{margin:13px 0 0}article{margin:16px 0;padding:24px 17px}h2.headline{font-size:22px}}
+@media(max-width:880px){main{display:block;width:min(94%,640px)}aside{position:static;padding:25px 6px 0}h1{font-size:29px;margin:16px 0}.intro{display:none}small{font-size:12px;margin-bottom:8px}button{font-size:14px;padding:9px 8px;min-height:44px}nav{gap:6px}footer{margin:13px 0 0}article{margin:16px 0;padding:24px 17px}h2.headline{font-size:22px}}
 </style>
 <main><aside>
 <div class="label">AXING SKILLS　/　01</div>

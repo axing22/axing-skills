@@ -8,7 +8,7 @@
 
 **手里有个观点，写出来却像一份功能清单？** 先让 AI 追问这个判断靠什么成立。拿一份真实材料说明问题，再决定怎么写、配什么图、结尾请读者做什么。
 
-[打开使用指南](skills/wechat-official-account-pipeline/) · [读 14 步写作方法](skills/wechat-official-account-pipeline/references/workflow.md) · [看一篇样稿](skills/wechat-official-account-pipeline/examples/article.md)
+[在线试读四种排版](https://axing22.com/wechat-preview) · [打开使用指南](skills/wechat-official-account-pipeline/) · [读 14 步写作方法](skills/wechat-official-account-pipeline/references/workflow.md) · [看样稿原文](skills/wechat-official-account-pipeline/examples/article.md)
 
 ![公众号长文工作流的实际排版预览](skills/wechat-official-account-pipeline/examples/preview.png)
 
