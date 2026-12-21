@@ -1,0 +1,16 @@
+**/.env
+**/.env.*
+!**/.env.example
+**/*.env
+**/accounts/
+**/.DS_Store
+**/out/
+**/node_modules/
+**/*.log
+**/*.pem
+**/*.key
+**/.npmrc
+**/*.bak*
+**/.idea/
+**/.vscode/
+**/private/

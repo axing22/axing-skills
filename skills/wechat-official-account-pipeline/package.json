@@ -1,0 +1,26 @@
+{
+  "name": "wechat-official-account-pipeline",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "help": "node scripts/wechat_draft_pipeline.mjs --help",
+    "accounts": "node scripts/wechat_draft_pipeline.mjs --list-accounts",
+    "test": "node --test",
+    "verify:draft": "node scripts/verify_draft.mjs",
+    "preview": "node scripts/preview.mjs",
+    "sync:articles": "node scripts/wechat_article_sync.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "highlight.js": "^11.11.1",
+    "markdown-it": "^14.1.0",
+    "turndown": "^7.2.2",
+    "turndown-plugin-gfm": "^1.0.2",
+    "yaml": "^2.8.1"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "license": "MIT"
+}

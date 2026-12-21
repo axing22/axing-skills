@@ -1,0 +1,22 @@
+name: focus-green
+description: 更偏内容杂志感的绿色阅读主题
+styles:
+  section: 'font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:#333333;font-size:16px;line-height:1.85;word-break:break-word;'
+  p: 'margin:0 0 18px;color:#333333;'
+  h1: 'font-size:30px;line-height:1.3;margin:0 0 20px;font-weight:800;color:#17351f;letter-spacing:0;'
+  h2: 'font-size:22px;line-height:1.45;margin:32px 0 16px;font-weight:700;color:#17351f;padding:10px 14px;background:#eff8f1;border-radius:6px;'
+  h3: 'font-size:18px;line-height:1.55;margin:24px 0 12px;font-weight:700;color:#1f5d35;'
+  blockquote: 'margin:20px 0;padding:16px 18px;background:#f4fbf5;border-left:4px solid #2f9e44;color:#4b5563;border-radius:4px;'
+  ul: 'margin:0 0 18px;padding-left:24px;'
+  ol: 'margin:0 0 18px;padding-left:24px;'
+  li: 'margin:0 0 8px;color:#333333;'
+  a: 'color:#19713f;text-decoration:underline;'
+  img: 'display:block;max-width:100%;height:auto;margin:24px auto;border-radius:8px;box-shadow:0 8px 20px rgba(26,71,42,0.08);'
+  inlineCode: 'font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;background:#eef7f0;border-radius:4px;padding:2px 6px;font-size:14px;color:#184d2b;'
+  pre: 'margin:20px 0;padding:16px;background:#183d26;color:#edf7f0;border-radius:8px;overflow:auto;line-height:1.65;'
+  preCode: 'font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;background:transparent;padding:0;border:none;color:inherit;font-size:14px;'
+  strong: 'font-weight:700;color:#111111;'
+  table: 'width:100%;border-collapse:collapse;margin:20px 0;font-size:14px;'
+  th: 'border:1px solid #d7e7da;padding:10px 12px;background:#f4fbf5;text-align:left;color:#17351f;'
+  td: 'border:1px solid #d7e7da;padding:10px 12px;vertical-align:top;color:#333333;'
+  hr: 'border:none;border-top:1px solid #d7e7da;margin:30px 0;'
